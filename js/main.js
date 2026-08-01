@@ -141,4 +141,45 @@
       { passive: true }
     );
   }
+
+  /* ── Image Slider ── */
+  const sliders = document.querySelectorAll(".work-card-visual--slider");
+  sliders.forEach((slider) => {
+    const track = slider.querySelector(".slider-track");
+    const dots = slider.querySelectorAll(".slider-dot");
+    const slides = track.querySelectorAll("img");
+    let current = 0;
+    const total = slides.length;
+    let intervalId = null;
+    let paused = false;
+
+    const goTo = (index) => {
+      current = index;
+      track.style.transform = `translateX(-${current * 100}%)`;
+      dots.forEach((d, i) => d.classList.toggle("active", i === current));
+    };
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener("click", () => goTo(i));
+    });
+
+    const startInterval = () => {
+      if (intervalId) clearInterval(intervalId);
+      intervalId = setInterval(() => {
+        if (!paused) goTo((current + 1) % total);
+      }, 4000);
+    };
+
+    startInterval();
+
+    // Pause auto-advance when slider is hidden or off-screen
+    const visibilityObserver = new IntersectionObserver(
+      (entries) => {
+        paused = !entries[0].isIntersecting;
+      },
+      { threshold: 0.1 }
+    );
+    visibilityObserver.observe(slider.closest(".work-card"));
+  });
+
 })();
