@@ -521,6 +521,53 @@ ul { list-style: none; }
 .work-card-visual--analytics { background: var(--grad-analytics); }
 .work-card-visual--api { background: var(--grad-api); }
 
+/* Image slider */
+.work-card-visual--slider {
+  position: relative;
+  overflow: hidden;
+}
+.slider-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+.slider-track img {
+  min-width: 100%;
+  height: 100%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.slider-dots {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 2;
+}
+.slider-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.3s;
+  /* Larger touch target via pseudo-element */
+  position: relative;
+}
+.slider-dot::before {
+  content: "";
+  position: absolute;
+  inset: -14px;
+}
+.slider-dot.active {
+  background: #fff;
+}
+
 .work-card-icon {
   font-size: 3rem;
   opacity: 0.7;
@@ -1076,6 +1123,19 @@ ul { list-style: none; }
   .section { padding: 3.5rem 0; }
   .hero { min-height: auto; padding-bottom: 2rem; }
   .contact-box { padding: 2rem 1.5rem; }
+}
+
+/* ---- Respect user motion preferences ---- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .slider-track { transition: none !important; }
 }
 
 @media (max-width: 480px) {
