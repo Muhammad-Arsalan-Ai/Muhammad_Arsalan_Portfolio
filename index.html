@@ -33,6 +33,44 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Arsalan",
+    "givenName": "Muhammad",
+    "familyName": "Arsalan",
+    "jobTitle": "Data Professional",
+    "description": "Data Professional with 3+ years of experience in data engineering, analytics dashboards, web scraping, data extraction, Python automation, and cloud data pipelines.",
+    "url": "https://muhammad-arsalan-ai.github.io/portfolio/",
+    "image": "https://muhammad-arsalan-ai.github.io/portfolio/assets/images/profile.jpg",
+    "sameAs": [
+      "https://github.com/Muhammad-Arsalan-Ai",
+      "https://www.linkedin.com/in/muhammad-arsalan-ai/"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Karachi",
+      "addressCountry": "PK"
+    },
+    "knowsAbout": [
+      "Data Engineering",
+      "Data Analytics",
+      "Web Scraping",
+      "Data Extraction",
+      "Python Automation",
+      "Apache Airflow",
+      "Apache Kafka",
+      "PySpark",
+      "Power BI",
+      "AWS",
+      "Azure",
+      "ETL Pipelines"
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -135,6 +173,8 @@
                 src="assets/images/stock-crypto-pipeline.png"
                 alt="Real-Time Stock and Crypto Data Pipeline Automation architecture diagram"
                 loading="eager"
+                width="1200"
+                height="600"
               />
             </div>
             <div class="work-card-body">
@@ -164,9 +204,11 @@
           <article class="work-card" data-category="engineering">
             <div class="work-card-visual">
               <img
-                src="https://raw.githubusercontent.com/Muhammad-Arsalan-Ai/AWS-Real-Time-Data-Streaming/main/Architecture.png"
+                src="assets/images/aws-real-time-data-streaming.png"
                 alt="AWS Real-Time Data Streaming architecture diagram"
                 loading="lazy"
+                width="640"
+                height="400"
               />
             </div>
             <div class="work-card-body">
@@ -184,11 +226,14 @@
 
           <!-- 3. ETL Pipeline -->
           <article class="work-card" data-category="engineering automation">
-            <div class="work-card-visual work-card-visual--engineering">
-              <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <path d="M12 3v4M12 17v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M3 12h4M17 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
-                <circle cx="12" cy="12" r="3"/>
-              </svg>
+            <div class="work-card-visual">
+              <img
+                src="assets/images/excel-to-mysql-and-postgresql.png"
+                alt="ETL Pipeline: Excel to MySQL and PostgreSQL architecture"
+                loading="lazy"
+                width="640"
+                height="400"
+              />
             </div>
             <div class="work-card-body">
               <div class="work-card-tags">
@@ -208,11 +253,14 @@
 
           <!-- 4. Counselor Recommendation -->
           <article class="work-card" data-category="engineering automation">
-            <div class="work-card-visual work-card-visual--engineering">
-              <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/>
-                <path d="M12 7v4M8.5 15.5L12 11l3.5 4.5M5 17l3.5-2M19 17l-3.5-2"/>
-              </svg>
+            <div class="work-card-visual">
+              <img
+                src="assets/images/counselor-recommendation-system.png"
+                alt="Counselor Recommendation System architecture"
+                loading="lazy"
+                width="640"
+                height="400"
+              />
             </div>
             <div class="work-card-body">
               <div class="work-card-tags">
@@ -229,12 +277,27 @@
 
           <!-- 5. Financial Dashboard Power BI -->
           <article class="work-card" data-category="analytics">
-            <div class="work-card-visual">
-              <img
-                src="https://raw.githubusercontent.com/Muhammad-Arsalan-Ai/Financial-Dashboard-PowerBi/main/assets/financial-dashboard-preview.png"
-                alt="Finance Department Dashboard Power BI preview"
-                loading="lazy"
-              />
+            <div class="work-card-visual work-card-visual--slider">
+              <div class="slider-track">
+                <img
+                  src="assets/images/financial-power-bi-dashboard.png"
+                  alt="Finance Department Dashboard Power BI preview"
+                  loading="lazy"
+                  width="640"
+                  height="400"
+                />
+                <img
+                  src="assets/images/Financial-Dashboard-PowerBi.png"
+                  alt="Financial Dashboard Power BI additional view"
+                  loading="lazy"
+                  width="640"
+                  height="400"
+                />
+              </div>
+              <div class="slider-dots">
+                <button class="slider-dot active" aria-label="Slide 1"></button>
+                <button class="slider-dot" aria-label="Slide 2"></button>
+              </div>
             </div>
             <div class="work-card-body">
               <div class="work-card-tags">
@@ -254,10 +317,14 @@
 
           <!-- 6. Consumer Financial Complaints -->
           <article class="work-card" data-category="analytics">
-            <div class="work-card-visual work-card-visual--analytics">
-              <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/>
-              </svg>
+            <div class="work-card-visual">
+              <img
+                src="assets/images/consumer-financial-complaints-dashboard.png"
+                alt="Consumer Financial Complaints Dashboard preview"
+                loading="lazy"
+                width="640"
+                height="400"
+              />
             </div>
             <div class="work-card-body">
               <div class="work-card-tags">
@@ -275,10 +342,14 @@
 
           <!-- 7. GovFinder -->
           <article class="work-card" data-category="scraping automation">
-            <div class="work-card-visual work-card-visual--scraping">
-              <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <ellipse cx="11" cy="11" rx="7" ry="7"/><path d="M16 16l4.5 4.5"/><path d="M8 11h6M11 8v6"/>
-              </svg>
+            <div class="work-card-visual">
+              <img
+                src="assets/images/govfinder-web-scraping.png"
+                alt="GovFinder Web Scraping tool preview"
+                loading="lazy"
+                width="640"
+                height="400"
+              />
             </div>
             <div class="work-card-body">
               <div class="work-card-tags">
@@ -298,11 +369,14 @@
 
           <!-- 8. Tamimi Markets -->
           <article class="work-card" data-category="scraping automation">
-            <div class="work-card-visual work-card-visual--api">
-              <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <path d="M6 6h15l-1.5 9H7.5L6 6z"/><path d="M6 6L5 3H2"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/>
-                <path d="M10 10h4M12 8v4"/>
-              </svg>
+            <div class="work-card-visual">
+              <img
+                src="assets/images/tamimi-markets-product-scraper.png"
+                alt="Tamimi Markets Product Scraper preview"
+                loading="lazy"
+                width="640"
+                height="400"
+              />
             </div>
             <div class="work-card-body">
               <div class="work-card-tags">
@@ -319,11 +393,14 @@
 
           <!-- 9. WOB Scraper -->
           <article class="work-card" data-category="scraping">
-            <div class="work-card-visual work-card-visual--scraping">
-              <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
-                <path d="M8 7h8M8 11h8M8 15h4"/>
-              </svg>
+            <div class="work-card-visual">
+              <img
+                src="assets/images/wob-product-sitemap-scraper.png"
+                alt="WOB Product Sitemap Scraper preview"
+                loading="lazy"
+                width="640"
+                height="400"
+              />
             </div>
             <div class="work-card-body">
               <div class="work-card-tags">
